@@ -1,0 +1,4525 @@
+[
+  {
+    "count": "1",
+    "name": "Aak",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Angelina",
+    "category": [
+      "character",
+      "6 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Archetto",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ascalon",
+    "category": [
+      "character",
+      "6 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ash",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Astgenne the Lightchaser",
+    "category": [
+      "character",
+      "6 star", 
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bagpipe",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blaze",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blaze the Igniting Spark",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blemishine",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Carnelian",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ceobe",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ch'en",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ch'en the Holungday",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ch'en the Dawntreak",
+    "category": [
+      "operator",
+      "6 star",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Chongyue",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Civilight Eterna",
+    "category": [
+      "character",
+      "6 star", 
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Crownslayer",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Degenbrecher",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Dorothy",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Dusk",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ebenholz",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ela",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Entelechia",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Eunectes",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Executor the Ex Foedere",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Exusiai",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "exusiai the New Covenant",
+    "category": [
+      "character",
+      "6 star", 
+      "alter",
+      "limited",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Eyjafjalla",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Eyjafjalla the Hvit Aska",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fartooth",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fiammetta",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Flametail",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gavial the Invincible",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gladiia",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gnosis",
+    "category": [
+      "character",
+      "6 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Goldenglow",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Haruka",
+    "category": [
+      "character",
+      "6 star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hellagur",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ho'olheyak",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hoederer",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Horn",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hoshiguma",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hoshiguma the Breacher",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ifrit",
+    "category": [
+      "character",
+      "6 star",
+      "caster"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ines",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Irene",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Jessica the Liberated",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter", 
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kalt'tsit",
+    "category": [
+      "character",
+      "6 star",
+      "medic", 
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kirin R Yato",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "limited",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lappland the Decadenza",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lee",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Leizi the Thunderbringer",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lemuen",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lessing",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lin",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ling",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "supporter",
+      "ranged",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Logos",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lumen",
+    "category": [
+      "character",
+      "6 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Magallan",
+    "category": [
+      "character",
+      "6 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mantra",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Marcille",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mizuki",
+    "category": [
+      "character",
+      "6 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mon3tr",
+    "category": [
+      "character",
+      "6 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mostima",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mountain",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mudrock",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Muelsyse",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "vanguard",
+      "block",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mlynar",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Narantuya",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nasti",
+    "category": [
+      "operator",
+      "6 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nearl the Radiant Knight",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Necrass",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nian",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nightingale",
+    "category": [
+      "character",
+      "6 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nymph",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pallas",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Passenger",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Penance",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pepe",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Phantom",
+    "category": [
+      "character",
+      "6 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pozëmka",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pramanix the Prerita",
+    "category": [
+      "character",
+      "6 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Qiubai",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Raidian",
+    "category": [
+      "character",
+      "6 star",
+      "wellfare",
+      "supporter",
+      "ranged",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ray",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Reed the Flame Shadow",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "medic",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rosa",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rosmontis",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "sniper"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Saga",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Saileach",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Sakiko Togawa ",
+    "count": 1,
+    "category": [
+      "6 star", 
+      "guard",
+      "block",
+      "limited"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sankta Miksaparato",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Saria",
+    "category": [
+      "character",
+      "6 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Schwarz",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shining",
+    "category": [
+      "character",
+      "6 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shu",
+    "category": [
+      "character",
+      "6 star",
+      "defender"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Siege",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Silence the Paradigmatic",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "wellfare",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "SilverAsh",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "SilverAsh the Reignfrost",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Skadi",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Skadi the Corrupting Heart",
+    "category": [
+      "character",
+      "6 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Specter The Unchained",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "limited",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Stainless",
+    "category": [
+      "character",
+      "6 star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Surtr",
+    "category": [
+      "character",
+      "6 star", 
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Suzuran",
+    "category": [
+      "character",
+      "6 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Swire the Elegant Wit",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Texas the Omertosa",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Thorns",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Thorns the Lodestar",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Titi",
+    "category": [
+      "operator",
+      "6 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tragodia",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Typhon",
+    "category": [
+      "character",
+      "6 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ulpianus",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vigil",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vina Victoria",
+    "category": [
+      "character",
+      "6 star",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Virtuosa",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Viviana",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vulpisfoglia",
+    "category": [
+      "character",
+      "6 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "W",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wang",
+    "category": [
+      "character",
+      "6 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Weedy",
+    "category": [
+      "character",
+      "6 star",
+      "sniper"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wis'adel",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "alter",
+      "sniper"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Yu",
+    "category": [
+      "character",
+      "6 star",
+      "limited",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Zima the Raging Tide",
+    "category": [
+      "character",
+      "6 star",
+      "guard"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Zuo Le",
+    "category": [
+      "character",
+      "6 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Absinthe",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Akafuyu",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Alanna",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Almond",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Amiya",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Guard Amiya",
+    "category": [
+      "character",
+      "5 star",
+      "alter",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Medic Amiya",
+    "category": [
+      "character",
+      "5 star",
+      "alter", 
+      "medic",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Andreana",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Aosta",
+    "category": [
+      "character",
+      "5 star", 
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "April",
+    "category": [
+      "character",
+      "5 star", 
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Aroma",
+    "category": [
+      "character",
+      "5 star", 
+      "caster"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Asbestos",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ashlock",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Astesia",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Astgenne",
+    "category": [
+      "character",
+      "5 star", 
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Aurora",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ayerscape",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bassline",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Beeswax",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bena",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bibeak",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bison",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blacknight",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blitz",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Blue Poison",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bobbing",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Breeze",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Brigid",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Broca",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bryophyta",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cairn",
+    "category": [
+      "operator",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "useful": true
+  },
+  {
+    "count": "1",
+    "name": "Cantabile",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Catherine",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cement",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ceylon",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Chiave",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Chilchuck",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cliffheart",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Coldshot",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Corroserum",
+    "category": [
+      "character",
+      "5 star",
+      "caster"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Croissant",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Czerny",
+    "category": [
+      "character",
+      "5 star",
+      "wellfare",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Dagda",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Delphine",
+    "category": [
+      "character",
+      "5 star",
+      "wellfare",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Diamante",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Doc",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Elysium",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Enforcer",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Erato",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "executor",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fang the Fire-Sharpened",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "FEater",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Figurino",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Firewatch",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Firewhistle",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Flamebringer",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Flint",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Folinic",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Franka",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Frost",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fuze",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Glaucus",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gracebearer",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Grain Buds",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Grani",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "GreyThroat",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Greyy the lightningbearer",
+    "category": [
+      "character",
+      "5 star",
+      "alter", 
+      "sniper"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hadiya",
+    "category": [
+      "character",
+      "5 star",
+      "guard"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Harmonie",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Harold",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Heavyrain",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Heidi",
+    "category": [
+      "character",
+      "5 star",
+      "wellfare",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hibiscus the Purifier",
+    "category": [
+      "character",
+      "5 star", 
+      "alter",
+      "medic",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Honeyberry",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Highmore",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hung",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Iana",
+    "category": [
+      "character",
+      "5 star",
+      "limited",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Indra",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Insider",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Iris",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Istina",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Jieyun",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kafka",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kazemaru",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kestrel",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kichisei",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kirara",
+    "category": [
+      "character",
+      "5 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kjera",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kroos the Keen Glint",
+    "category": [
+      "character",
+      "5 star",
+      "alter",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "La Pluma",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Laios",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lappland",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lava the Purgatory",
+    "category": [
+      "character",
+      "5 star", 
+      "alter",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Leizi",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Leonhardt",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Leto",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Liskarm",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lucilla",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lunacub",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Manticore",
+    "category": [
+      "character",
+      "5 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Matsukiri",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mayer",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Melanite",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Meteorite",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Minimalist",
+    "category": [
+      "character",
+      "5 star", 
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mint",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Miss.Christine",
+    "category": [
+      "character",
+      "5 star", 
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Misumi Uika",
+    "count": 1,
+    "category": [
+      "5 star", 
+      "supporter",
+      "ranged",
+      "limited"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mitm",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Morgan",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mr. Nothing",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mulberry",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nearl",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nightmare",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nine-Colored Deer",
+    "category": [
+      "character",
+      "5 star", 
+      "limited",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Nowell",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Odda",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Paprika",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Papyrus",
+    "category": [
+      "character",
+      "5 star", 
+      "wellfare",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Perfumer the Distilled",
+    "category": [
+      "operator",
+      "5 star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Philae",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Platinum",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Poncirus",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pramanix",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Projekt Red",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Provence",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Proviso",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ptilopsis",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Puzzle",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Qanipalaat",
+    "category": [
+      "character",
+      "5 star", 
+      "wellfare",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Qeurcus",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rathalos S Noir Corne",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Record Keeper",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Reed",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Robin",
+    "category": [
+      "character",
+      "5 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rockrock",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rose Salt",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sand Reckoner",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Santalla",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Savage",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Scene",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Senshi",
+    "category": [
+      "character",
+      "5 star", 
+      "limited",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sesa",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shalem",
+    "category": [
+      "character",
+      "5 star", 
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shamare",
+    "category": [
+      "character",
+      "5 star", 
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sideroca",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Silence",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Skybox",
+    "category": [
+      "operator",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Skyfire",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Snow Hunter",
+    "category": [
+      "character",
+      "5 star",
+      "hunter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Snowsant",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sora",
+    "category": [
+      "character",
+      "5 star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Specter",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Spuria",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Surfer",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Swire",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tachanka",
+    "category": [
+      "character",
+      "5 star", 
+      "limited",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Taraxacum",
+    "category": [
+      "operator",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tecno",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tequilla",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Texas",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tin man",
+    "category": [
+      "character",
+      "5 star", 
+      "wellfare",
+      "specialist",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tippi",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Toddifons",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tomimi",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tsukinogi",
+    "category": [
+      "character",
+      "5 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Tuye",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Underflow",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Valarqvin",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Varkáris",
+    "category": [
+      "operator",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vendela",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vetochki",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vulcan",
+    "category": [
+      "character",
+      "5 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Waai Fu",
+    "category": [
+      "character",
+      "5 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Wakaba Mutsumi",
+    "count": 1,
+    "category": [
+      "5 star", 
+      "specialist",
+      "block",
+      "limited"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wanqing",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Warfarin",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Warmy",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Whislash",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wisperain",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wild mane",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Wind Chimes",
+    "category": [
+      "character",
+      "5 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Windflit",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fulfenite",
+    "category": [
+      "character",
+      "5 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Xingzhu",
+    "category": [
+      "character",
+      "5 star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Yahata Umiri",
+    "count": 1,
+    "category": [
+      "5 star", 
+      "specialist",
+      "limited"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Yutenji Nyamu",
+    "count": 1,
+    "category": [
+      "5 star", 
+      "guard",
+      "block",
+      "limited"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Zima",
+    "category": [
+      "character",
+      "5 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Aciddrop",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Akkord",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ambriel",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Arene",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Beanstalk",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Beehunter",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Bubble",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Caper",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Chestnut",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Click",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Contrail",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Conviction",
+    "category": [
+      "character",
+      "4 star",
+      "guard"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Courier",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cuora",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cutter",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Deepcolor",
+    "category": [
+      "character",
+      "4 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Dobermann",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Dur-nar",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Earthspirit",
+    "category": [
+      "character",
+      "4 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Estelle",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ethan",
+    "category": [
+      "character",
+      "4 star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Frostleaf",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gavial",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gitano",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gravel",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Greyy",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Gummy",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Haze",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Humus",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Indigo",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Jackie",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Jaye",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Jessica",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Luo Xiaohei",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lutonada",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Matoimaru",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "matterhorn",
+    "category": [
+      "character",
+      "4 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "May",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Meteor",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Mousse",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Myrrh",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Myrtle",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Perfumer",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pinecone",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Podenco",
+    "category": [
+      "character",
+      "4 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Pudding",
+    "category": [
+      "character",
+      "4 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Purestream",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Quartz",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Roberta",
+    "category": [
+      "character",
+      "4 star",
+      "supporter",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rope",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Scavenger",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shaw",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Shirayuki",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Snegurochka",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Sussurro",
+    "category": [
+      "character",
+      "4 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Totter",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Utage",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Verdant",
+    "category": [
+      "character",
+      "4 star",
+      "specialist",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vermeil",
+    "category": [
+      "character",
+      "4 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vigna",
+    "category": [
+      "character",
+      "4 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Windscoot",
+    "category": [
+      "character",
+      "4 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Adnachiel",
+    "category": [
+      "character",
+      "3 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ansel",
+    "category": [
+      "character",
+      "3 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Beagle",
+    "category": [
+      "character",
+      "3 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Cardigan",
+    "category": [
+      "character",
+      "3 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Catapult",
+    "category": [
+      "character",
+      "3 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Fang",
+    "category": [
+      "character",
+      "3 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Hibiscus",
+    "category": [
+      "character",
+      "3 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Kroos",
+    "category": [
+      "character",
+      "3 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lava",
+    "category": [
+      "character",
+      "3 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Melantha",
+    "category": [
+      "character",
+      "3 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Midnight",
+    "category": [
+      "character",
+      "3 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Orchid",
+    "category": [
+      "character",
+      "3 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Plume",
+    "category": [
+      "character",
+      "3 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Popukar",
+    "category": [
+      "character",
+      "3 star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Spot",
+    "category": [
+      "character",
+      "3 star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Steward",
+    "category": [
+      "character",
+      "3 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Vanilla",
+    "category": [
+      "character",
+      "3 star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "12F",
+    "category": [
+      "character",
+      "low star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Durin",
+    "category": [
+      "character",
+      "low star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Noir Corne",
+    "category": [
+      "character",
+      "low star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Rangers",
+    "category": [
+      "character",
+      "low star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Yato",
+    "category": [
+      "character",
+      "low star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "CONFESS-47",
+    "category": [
+      "character",
+      "low star",
+      "vanguard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Castle-3",
+    "category": [
+      "character",
+      "low star",
+      "guard",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Friston-3",
+    "category": [
+      "character",
+      "low star",
+      "defender",
+      "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Justice Knight",
+    "category": [
+      "character",
+      "low star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Lancet-2",
+    "category": [
+      "character",
+      "low star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "PhonoR-0",
+    "category": [
+      "character",
+      "low star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "THRM-EX",
+    "category": [
+      "character",
+      "low star",
+      "specialist"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Terra Research Commission",
+    "category": [
+      "character",
+      "low star",
+      "sniper"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "U-Official",
+    "category": [
+      "character",
+      "low star",
+      "supporter"
+    ],
+    "progression": true
+  },
+  {
+    "count": "13",
+    "name": "progressive 6 star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  },
+  {
+    "count": "13",
+    "name": "progressive 5 star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  },
+  {
+    "count": "2",
+    "name": "progressive 4 star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  },
+  {
+    "count": "2",
+    "name": "progressive 3 star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "progressive low star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  }
+]

@@ -4382,7 +4382,7 @@
     "name": "12F",
     "category": [
       "character",
-      "low star",
+      "2 star",
       "caster",
       "ranged"
     ],
@@ -4393,7 +4393,7 @@
     "name": "Durin",
     "category": [
       "character",
-      "low star",
+      "2 star",
       "caster",
       "ranged"
     ],
@@ -4404,7 +4404,7 @@
     "name": "Noir Corne",
     "category": [
       "character",
-      "low star",
+      "2 star",
       "defender",
       "block"
     ],
@@ -4415,7 +4415,7 @@
     "name": "Rangers",
     "category": [
       "character",
-      "low star",
+      "2 star",
       "sniper",
       "ranged"
     ],
@@ -4426,7 +4426,7 @@
     "name": "Yato",
     "category": [
       "character",
-      "low star",
+      "2 star",
       "vanguard",
       "block"
     ],
@@ -4437,7 +4437,7 @@
     "name": "CONFESS-47",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "vanguard",
       "block"
     ],
@@ -4448,7 +4448,7 @@
     "name": "Castle-3",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "guard",
       "block"
     ],
@@ -4459,7 +4459,7 @@
     "name": "Friston-3",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "defender",
       "block"
     ],
@@ -4470,7 +4470,7 @@
     "name": "Justice Knight",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "sniper",
       "ranged"
     ],
@@ -4481,7 +4481,7 @@
     "name": "Lancet-2",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "medic"
     ],
     "progression": true
@@ -4491,7 +4491,7 @@
     "name": "PhonoR-0",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "supporter",
       "ranged"
     ],
@@ -4502,7 +4502,7 @@
     "name": "THRM-EX",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "specialist"
     ],
     "progression": true
@@ -4512,7 +4512,7 @@
     "name": "Terra Research Commission",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "sniper"
     ],
     "progression": true
@@ -4522,7 +4522,7 @@
     "name": "U-Official",
     "category": [
       "character",
-      "low star",
+      "1 star",
       "supporter"
     ],
     "progression": true
@@ -4561,7 +4561,15 @@
   },
   {
     "count": "1",
-    "name": "progressive low star",
+    "name": "progressive 2 star",
+    "category": [
+      "progressive characters"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "progressive 1 star",
     "category": [
       "progressive characters"
     ],

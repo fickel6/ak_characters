@@ -1368,7 +1368,8 @@
     "category": [
       "character",
       "6 star",
-      "specialist"
+      "specialist",
+      "ranged"
     ],
     "progression": true
   },
@@ -1412,7 +1413,8 @@
     "category": [
       "character",
       "6 star",
-      "guard"
+      "guard",
+      "block"
     ],
     "progression": true
   },
@@ -1707,6 +1709,17 @@
   {
     "count": "1",
     "name": "Bobbing",
+    "category": [
+      "character",
+      "5 star",
+      "supporter",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Botani",
     "category": [
       "character",
       "5 star",
@@ -2236,22 +2249,22 @@
   },
   {
     "count": "1",
-    "name": "Honeyberry",
-    "category": [
-      "character",
-      "5 star",
-      "medic"
-    ],
-    "progression": true
-  },
-  {
-    "count": "1",
     "name": "Highmore",
     "category": [
       "character",
       "5 star",
       "guard",
       "block"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Honeyberry",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
     ],
     "progression": true
   },
@@ -2325,6 +2338,17 @@
   {
     "count": "1",
     "name": "Jieyun",
+    "category": [
+      "character",
+      "5 star",
+      "sniper",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ju",
     "category": [
       "character",
       "5 star",
@@ -2904,6 +2928,17 @@
   },
   {
     "count": "1",
+    "name": "Ripresa",
+    "category": [
+      "character",
+      "5 star",
+      "caster",
+      "ranged"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
     "name": "Robin",
     "category": [
       "character",
@@ -3254,6 +3289,16 @@
   {
     "count": "1",
     "name": "Tuye",
+    "category": [
+      "character",
+      "5 star",
+      "medic"
+    ],
+    "progression": true
+  },
+  {
+    "count": "1",
+    "name": "Ukusik",
     "category": [
       "character",
       "5 star",
